@@ -109,7 +109,11 @@ Sonnet would:
 - drop 3553:4 and 4746:2;
 - keep 4397:7 and 5879:42 as they are.
 
-The Readings, Otherwise piece applies the agreed rulings and leaves the six disputed links flagged. `shams-citations.csv` and the Ganjoor patch are **not** changed. Applying the three drops and two additions there is a decision for a human reviewer.
+The agreed rulings are applied by `apply_recheck_fixes.py`, which is idempotent:
+- **The 3 drops** become `verification_status` `none`. Their reference and quotation are cleared, the meaning returns to its original, and `review_note` keeps the old reference and the reason.
+- **The 2 additions** go in a new `extra_references` column, and the appended meaning quotes every ayah in Quran order.
+
+`prepare_shams_pr.py` regenerated the patch and `shams-citations.csv` against `ganjoor-data@7d7beab`: 806 edits in 608 files. `verify_shams_pr.py`, extended to check the extra ayahs against both editions, verified 806/806. The six disputed links are unchanged and left for a human.
 
 ## Limitations
 - The reviewer is the same model family that wrote the annotations, though in a separate blind setup. Calibration shows it discriminates well, but it is not a human philologist. The 18 non-confirmed links and a sample of the confirmed ones deserve a scholar's eye.

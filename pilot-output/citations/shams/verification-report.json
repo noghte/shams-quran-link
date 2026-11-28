@@ -1,18 +1,19 @@
 {
   "status_counts": {
-    "none": 1971,
+    "none": 1974,
     "ambiguous": 946,
-    "supported": 865,
+    "supported": 862,
     "needs_review": 1
   },
-  "expected_edits": 809,
-  "verified_edits": 809,
-  "files": 609,
+  "extra_ayahs": 2,
+  "expected_edits": 806,
+  "verified_edits": 806,
+  "files": 608,
   "audit_outcomes": {
-    "draft_appended/supported": 29,
     "needs_review/none": 34,
+    "needs_review/supported": 13,
     "needs_review/ambiguous": 14,
-    "needs_review/supported": 13
+    "draft_appended/supported": 29
   },
   "batch_tokens": {
     "input": 2577379,

@@ -15,6 +15,7 @@ def main():
     rows = {key(r): r for r in csv.DictReader((SHAMS / "reviewed.csv").open())}
     assert list(rows) == list(original)
     stats = collections.Counter()
+    extras = 0
     for k, r in rows.items():
         old = original[k]
         assert (
@@ -32,14 +33,20 @@ def main():
             )
             assert r["arabic"] == corpus[ref][2] and r["fooladvand"] == corpus[ref][1]
             assert any(r["verified_span"] in h for h in json.loads(r["hemistichs"]))
-            num = r["ayah_number"].translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
-            assert (
-                r["meaning"]
-                == r["original_meaning"]
-                + f"\n\nسورهٔ {r['surah_name']}، آیهٔ {num}\n«{r['arabic']}»\nترجمهٔ فولادوند: «{r['fooladvand']}»"
-            )
+            # the appended meaning quotes every ayah the couplet takes up, in Quran order
+            refs = sorted({ref, *filter(None, r.get("extra_references", "").split(";"))},
+                          key=lambda x: tuple(map(int, x.split(":"))))
+            block = ""
+            for x in refs:
+                s_, n_ = map(int, x.split(":"))
+                nm, tx = ayah(arabic_edition, s_, n_)
+                assert tx == corpus[x][2]
+                num = str(n_).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
+                block += f"\n\nسورهٔ {nm}، آیهٔ {num}\n«{tx}»\nترجمهٔ فولادوند: «{corpus[x][1]}»"
+            assert r["meaning"] == r["original_meaning"] + block
+            extras += len(refs) - 1
         else:
-            assert not r["reference"] and r["meaning"] == r["original_meaning"]
+            assert not r["reference"] and not r.get("extra_references") and r["meaning"] == r["original_meaning"]
         stats[r["verification_status"]] += 1
     checks = json.loads((SHAMS / "patch-checks.json").read_bytes())
     expected = {
@@ -108,6 +115,7 @@ def main():
     )
     report = {
         "status_counts": stats,
+        "extra_ayahs": extras,
         "expected_edits": len(expected),
         "verified_edits": len(seen),
         "files": len(files),

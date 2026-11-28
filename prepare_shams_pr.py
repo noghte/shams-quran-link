@@ -143,6 +143,7 @@ def main():
                 "hemistichs",
                 "verified_span",
                 "reference",
+                "extra_references",
                 "surah_name",
                 "ayah_number",
                 "arabic",
