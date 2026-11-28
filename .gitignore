@@ -2,3 +2,4 @@
 __pycache__/
 /pilot-output/citations/shams/upstream/
 /ganjoor_all.s3db
+.venv-enrich/

@@ -27,6 +27,18 @@ def normalized(text):
     return ' '.join(re.findall(r'[^\W\d_]+', text))
 
 
+BASMALA = ['بسم', 'الله', 'الرحمن', 'الرحیم']
+
+
+def strip_basmala(ref, text):
+    """alquran.cloud's Uthmani text prefixes ayah 1 of surahs 2-114 with the Basmala, which is not part
+    of the ayah (and which Fooladvand does not translate). Remove it from quoted Arabic."""
+    words = text.split()
+    if ref.endswith(':1') and ref != '1:1' and normalized(' '.join(words[:4])).split() == BASMALA:
+        return ' '.join(words[4:])
+    return text
+
+
 def key(row):
     return f"{row['poem_id']}:{row['couplet_index']}"
 
@@ -74,7 +86,8 @@ def sources():
         editions[ed] = verses
     if any(set(v) != set(editions[AR]) for v in editions.values()):
         raise ValueError('Quran editions disagree on verse keys')
-    return {k: (editions[CLEAN][k], editions[FA][k], editions[AR][k],
+    # Only the quoted Uthmani text is corrected; the clean text used for retrieval stays as cached.
+    return {k: (editions[CLEAN][k], editions[FA][k], strip_basmala(k, editions[AR][k]),
                 editions['fa.makarem'][k], editions['fa.ansarian'][k]) for k in editions[AR]}
 
 

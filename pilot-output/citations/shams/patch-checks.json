@@ -1,8 +1,8 @@
 {
   "upstream": "7d7beabc1edfbddbd51835e979b309d653d25e39",
-  "supported": 865,
-  "appended": 809,
-  "files": 609,
+  "supported": 862,
+  "appended": 806,
+  "files": 608,
   "skipped": {
     "3630:11": "human_or_unmarked_summary",
     "3635:1": "verse_text_changed",

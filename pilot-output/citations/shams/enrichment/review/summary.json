@@ -1,0 +1,20 @@
+{
+ "links": 809,
+ "confirmed": 792,
+ "written_major": 1,
+ "written_minor_only": 35,
+ "relation_disagrees": 62,
+ "basmala_prefixed_arabic": 0,
+ "confirmed_not_unique": 9,
+ "weak": 7,
+ "unsupported": 1,
+ "verse_issues": 4,
+ "verse_major": 1,
+ "verse_issue_fields": {
+  "figure": 4
+ },
+ "models": {
+  "claude-opus-5-5": 1233
+ },
+ "flagged_rows": 110
+}

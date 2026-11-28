@@ -9,8 +9,10 @@ This project finds Quranic quotations and allusions in Moulavi's poetry on Ganjo
 | `pilot.py` | Four-couplet trial with manual approval before export. |
 | `moulavi_couplets.csv` | Moulavi couplets selected for citation screening and retrieval. |
 | `pilot-output/` | Cached Quran editions, screening decisions, and batch results. |
-| [Shams results](pilot-output/citations/shams/) | Review decisions in `reviewed.csv`, the 809 included citations in `shams-citations.csv`, the patch, and its verification report. |
+| [Shams results](pilot-output/citations/shams/) | Review decisions in `reviewed.csv`, the 806 included citations in `shams-citations.csv` (two quote a second ayah, in `extra_references`), the patch, and its verification report. |
 | [Citation explorer](shams-quran-graph.html) · [Network view](shams-network.html) | Open locally to explore the cited verses and their connections across 609 poems. |
+| [Atlas](shams-atlas.html) | Quran order ↔ Divan order threads, a filtered network and a theme breakdown, with AI annotations. Open locally, like the other pages. |
+| `enrich_opus.py` · `build_shams_atlas.py` | Claude Opus 5.5 annotations: a closed theme and figure vocabulary per verse, plus relation type, strength and a Persian/English gloss per cited couplet. They are written to `pilot-output/citations/shams/enrichment/` and leave the reviewed CSV untouched. The builder embeds them into the atlas. |
 
 ## Citation workflow
 

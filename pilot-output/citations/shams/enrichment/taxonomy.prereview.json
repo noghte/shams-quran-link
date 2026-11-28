@@ -1,0 +1,282 @@
+{
+  "themes": [
+    {
+      "key": "tawhid_divine_names",
+      "en": "Divine Unity & Names",
+      "fa": "توحید و اسماء الهی",
+      "description": "Verses proclaiming God's oneness, incomparability and attributes, such as al-Ikhlas, the Throne Verse and 'the First and the Last'."
+    },
+    {
+      "key": "divine_sovereignty_decree",
+      "en": "Sovereignty & Decree",
+      "fa": "قدرت و قضا و قدر",
+      "description": "God's absolute kingship, will and determining power: giving and taking dominion, effacing and confirming, divine ruse, and 'you did not throw when you threw'."
+    },
+    {
+      "key": "creation_signs",
+      "en": "Creation & Signs",
+      "fa": "آفرینش و آیات آفاقی",
+      "description": "The making of heavens and earth, rain, vegetation, seas, animals and celestial bodies as signs pointing to the Creator."
+    },
+    {
+      "key": "theophany_divine_light",
+      "en": "Theophany & Light",
+      "fa": "تجلی و نور الهی",
+      "description": "God's self-disclosure and light: the Light Verse, the shattered mountain at Sinai, the burning bush, the Face of God wherever one turns."
+    },
+    {
+      "key": "ascension_nearness",
+      "en": "Ascension & Nearness",
+      "fa": "معراج و قرب",
+      "description": "Divine proximity and the mystic ascent: the Night Journey, 'two bows' length or nearer', closer than the jugular vein, the opening of the breast."
+    },
+    {
+      "key": "human_station_covenant",
+      "en": "Human Station & Covenant",
+      "fa": "کرامت انسان و میثاق الست",
+      "description": "Adam's creation and taught names, the primordial covenant of Alast, the Trust borne by man, and human nobility, toil and frailty."
+    },
+    {
+      "key": "nafs_and_heart",
+      "en": "Self & Heart",
+      "fa": "نفس و دل",
+      "description": "The states of the soul and heart: the commanding self, the tranquil soul, sealed, veiled or hardened hearts, and the self's deceptions."
+    },
+    {
+      "key": "death_resurrection_return",
+      "en": "Death, Resurrection & Return",
+      "fa": "مرگ، بعث و رجعت",
+      "description": "Dying and revival, the reassembling of bones, martyrs alive with their Lord, and the return of all things to God."
+    },
+    {
+      "key": "eschaton_judgment",
+      "en": "The Hour & Judgment",
+      "fa": "قیامت و حساب",
+      "description": "The trumpet blast, cosmic upheaval at the Hour, books of deeds, the laying bare of secrets and the Day of Reckoning."
+    },
+    {
+      "key": "paradise_wine",
+      "en": "Paradise & Its Drink",
+      "fa": "بهشت و شراب طهور",
+      "description": "Gardens, rivers, Kawthar, Salsabil, sealed wine and brimming cups promised to the righteous."
+    },
+    {
+      "key": "wrath_chastisement",
+      "en": "Wrath & Chastisement",
+      "fa": "قهر و عذاب الهی",
+      "description": "Divine punishment of the arrogant and deniers: hellfire, floods, plagues, swallowing earth and ruined nations."
+    },
+    {
+      "key": "mercy_repentance",
+      "en": "Mercy & Repentance",
+      "fa": "رحمت و توبه",
+      "description": "Forgiveness, sincere repentance, the transformation of sins into good deeds, and the prohibition of despair of God's mercy."
+    },
+    {
+      "key": "revelation_guidance",
+      "en": "Revelation & Guidance",
+      "fa": "وحی و هدایت",
+      "description": "Scripture, the Pen and Preserved Tablet, the Faithful Spirit, modes of divine speech, and the straight path versus misguidance."
+    },
+    {
+      "key": "worship_ritual",
+      "en": "Worship & Rites",
+      "fa": "عبادت و مناسک",
+      "description": "Prayer, ablution, fasting, pilgrimage, the Kaaba, glorification and listening to the Quran."
+    },
+    {
+      "key": "sacrifice_spending",
+      "en": "Self-Offering & Spending",
+      "fa": "انفاق و جان‌بازی",
+      "description": "Giving wealth and life in God's way: the goodly loan, charity, the bargain of souls for Paradise, and holy struggle."
+    },
+    {
+      "key": "patience_trust_gratitude",
+      "en": "Patience, Trust & Gratitude",
+      "fa": "صبر، توکل و شکر",
+      "description": "The virtues of steadfastness, reliance on God, consignment of one's affair to Him and thankfulness that increases grace."
+    },
+    {
+      "key": "worldliness_heedlessness",
+      "en": "Worldliness & Heedlessness",
+      "fa": "دنیا و غفلت",
+      "description": "The vanity of worldly life, rivalry in abundance, pride, ingratitude and the loss of heedless man."
+    },
+    {
+      "key": "beauty_longing_union",
+      "en": "Beauty, Longing & Union",
+      "fa": "جمال، فراق و وصال",
+      "description": "Episodes of overwhelming beauty, separation, yearning and reunion, as in Joseph's beauty, Jacob's grief and the healing shirt."
+    }
+  ],
+  "figures": [
+    {
+      "key": "none",
+      "en": "None",
+      "fa": "هیچ",
+      "description": "Verses that refer to no specific person, angel or narrative episode."
+    },
+    {
+      "key": "muhammad",
+      "en": "Muhammad",
+      "fa": "محمد (ص)",
+      "description": "The Prophet: his mission, Night Journey, ascension, the cave, victory, Kawthar and direct addresses to him."
+    },
+    {
+      "key": "adam",
+      "en": "Adam",
+      "fa": "آدم",
+      "description": "Adam's creation, the teaching of the names, the descent from the Garden and the children of Adam."
+    },
+    {
+      "key": "iblis_satan",
+      "en": "Iblis / Satan",
+      "fa": "ابلیس و شیطان",
+      "description": "Iblis's refusal to bow and Satan's whisperings and sowing of discord."
+    },
+    {
+      "key": "angels_spirit",
+      "en": "Angels & Spirit",
+      "fa": "فرشتگان و روح",
+      "description": "Gabriel the Faithful Spirit, Harut and Marut, recording angels, ranks of angels and the ascending Spirit."
+    },
+    {
+      "key": "abraham",
+      "en": "Abraham",
+      "fa": "ابراهیم",
+      "description": "Abraham and Ishmael building the Kaaba, the setting stars, the fire made cool, the four birds, the debate with Nimrod and his guests."
+    },
+    {
+      "key": "moses",
+      "en": "Moses",
+      "fa": "موسی",
+      "description": "Moses' infancy, the burning bush, the staff and white hand, Sinai, parting of the sea, the heifer and the wilderness."
+    },
+    {
+      "key": "pharaoh",
+      "en": "Pharaoh",
+      "fa": "فرعون",
+      "description": "Pharaoh, his magicians and court, the plagues and his drowning."
+    },
+    {
+      "key": "israelites",
+      "en": "Children of Israel",
+      "fa": "بنی‌اسرائیل",
+      "description": "The Israelites' complaints, refusal to enter the holy land, wandering, and the battle against Goliath."
+    },
+    {
+      "key": "samiri",
+      "en": "Samiri & the Calf",
+      "fa": "سامری و گوساله",
+      "description": "Samiri's dust from the messenger's trace, the golden calf and his curse of untouchability."
+    },
+    {
+      "key": "qarun",
+      "en": "Qarun",
+      "fa": "قارون",
+      "description": "Qarun's treasures, arrogance and being swallowed by the earth."
+    },
+    {
+      "key": "khidr",
+      "en": "Khidr",
+      "fa": "خضر",
+      "description": "Moses' journey to the meeting of the two seas and the servant endowed with knowledge from God's presence."
+    },
+    {
+      "key": "joseph",
+      "en": "Joseph",
+      "fa": "یوسف",
+      "description": "Joseph in the well, his sale, Zulaykha and the torn shirt, the women cutting their hands, prison and reunion."
+    },
+    {
+      "key": "jacob",
+      "en": "Jacob",
+      "fa": "یعقوب",
+      "description": "Jacob's blinding grief, scenting Joseph's shirt and regaining his sight."
+    },
+    {
+      "key": "noah",
+      "en": "Noah",
+      "fa": "نوح",
+      "description": "Noah's long preaching, his ark, the flood and the stubborn people."
+    },
+    {
+      "key": "jonah",
+      "en": "Jonah",
+      "fa": "یونس",
+      "description": "Dhu'l-Nun in the belly of the fish calling out from the darkness and his glorification."
+    },
+    {
+      "key": "mary",
+      "en": "Mary",
+      "fa": "مریم",
+      "description": "Mary's seclusion, the Spirit's appearance, the palm tree, fresh dates and her vow of silence."
+    },
+    {
+      "key": "jesus",
+      "en": "Jesus",
+      "fa": "عیسی",
+      "description": "Jesus son of Mary, the table from heaven, his non-crucifixion and refuge with his mother."
+    },
+    {
+      "key": "solomon",
+      "en": "Solomon",
+      "fa": "سلیمان",
+      "description": "Solomon's kingdom, speech of birds, the ant, the hoopoe, the wind, the jinn and his horses."
+    },
+    {
+      "key": "queen_of_sheba",
+      "en": "Queen of Sheba",
+      "fa": "بلقیس",
+      "description": "The queen of Sheba, her great throne and the crystal palace where she submitted."
+    },
+    {
+      "key": "david",
+      "en": "David",
+      "fa": "داوود",
+      "description": "David's psalmody with mountains and birds, softened iron and the gratitude of his house."
+    },
+    {
+      "key": "companions_of_cave",
+      "en": "Companions of the Cave",
+      "fa": "اصحاب کهف",
+      "description": "The sleepers in the cave, their dog at the threshold and their centuries of sleep."
+    },
+    {
+      "key": "revived_ones",
+      "en": "The Revived",
+      "fa": "زنده‌شدگان",
+      "description": "Those made to die and brought back: Uzayr and his donkey, the thousands who fled death, and the slain man struck with the heifer."
+    },
+    {
+      "key": "destroyed_peoples",
+      "en": "Destroyed Peoples",
+      "fa": "اقوام هلاک‌شده",
+      "description": "Nations ruined for denial: Sheba's flood, the blighted garden, the exiled people of the Book and abandoned gardens and springs."
+    },
+    {
+      "key": "people_of_elephant",
+      "en": "People of the Elephant",
+      "fa": "اصحاب فیل",
+      "description": "The army of the elephant destroyed by flocks of Ababil birds."
+    },
+    {
+      "key": "abu_lahab",
+      "en": "Abu Lahab",
+      "fa": "ابولهب",
+      "description": "Abu Lahab and his wife with the rope of palm fibre around her neck."
+    },
+    {
+      "key": "job",
+      "en": "Job",
+      "fa": "ایوب",
+      "description": "Job striking the ground with his foot to bring forth a cool healing spring."
+    },
+    {
+      "key": "dhul_qarnayn",
+      "en": "Dhu'l-Qarnayn",
+      "fa": "ذوالقرنین",
+      "description": "Dhu'l-Qarnayn and the barrier against Gog and Magog."
+    }
+  ]
+}

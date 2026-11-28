@@ -1,0 +1,30 @@
+{
+ "model": "claude-opus-5-5",
+ "issues": [
+  {
+   "key": "death_resurrection_return",
+   "problem": "«رجعت» is a technical term in Shi'i theology for certain people returning to this world before the Resurrection. It does not mean the return of all things to God, so the label is misleading.",
+   "fix": "مرگ، بعث و بازگشت به سوی خدا (or: مرگ، رستاخیز و معاد)"
+  },
+  {
+   "key": "none",
+   "problem": "«هیچ» on its own is unidiomatic as a filter or option label in a UI.",
+   "fix": "هیچ‌کدام (or: بدون شخصیت)"
+  },
+  {
+   "key": "human_station_covenant",
+   "problem": "«کرامت انسان» means only human nobility. The theme also covers Adam's creation, the Trust, and human toil and frailty, so 'station' is narrowed misleadingly.",
+   "fix": "مقام انسان و میثاق الست"
+  },
+  {
+   "key": "iblis_satan",
+   "problem": "The English slash marks one entity under two names. «و» suggests two separate figures.",
+   "fix": "ابلیس / شیطان"
+  },
+  {
+   "key": "worldliness_heedlessness",
+   "problem": "«دنیا» alone means 'the world' and does not express the vice of worldliness.",
+   "fix": "دنیادوستی و غفلت"
+  }
+ ]
+}
