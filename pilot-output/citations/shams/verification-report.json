@@ -9,10 +9,10 @@
   "verified_edits": 809,
   "files": 609,
   "audit_outcomes": {
-    "needs_review/supported": 13,
-    "needs_review/ambiguous": 14,
     "draft_appended/supported": 29,
-    "needs_review/none": 34
+    "needs_review/none": 34,
+    "needs_review/ambiguous": 14,
+    "needs_review/supported": 13
   },
   "batch_tokens": {
     "input": 2577379,

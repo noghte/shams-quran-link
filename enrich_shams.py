@@ -7,7 +7,7 @@ import csv
 import json
 
 from cite_moulavi import DEST, batch_request, write_jsonl
-from quran_retrieval import AR, FA, QURAN, key
+from quran_retrieval import AR, FA, QURAN, key, strip_basmala
 
 PREFIX = 'https://ganjoor.net/moulavi/shams'
 # Editorial holds on the previous single-ayah proposals, keyed to the specific attribution.
@@ -31,7 +31,8 @@ def ayah(edition, surah, number):
     verse = chapter['ayahs'][number - 1]
     if surah < 1 or number < 1 or chapter['number'] != surah or verse['numberInSurah'] != number:
         raise ValueError(f'Invalid coordinates {surah}:{number}')
-    return chapter['name'].removeprefix('سُورَةُ '), verse['text']
+    text = strip_basmala(f'{surah}:{number}', verse['text'])  # no-op unless the Arabic Basmala prefixes ayah 1
+    return chapter['name'].removeprefix('سُورَةُ '), text
 
 
 def enrich(row, arabic, persian):

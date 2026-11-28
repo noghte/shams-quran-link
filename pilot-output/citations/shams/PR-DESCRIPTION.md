@@ -22,10 +22,12 @@ Of 61 previously unresolved cases in the 90-couplet audit, the source check supp
 
 - 865 couplet citations passed source-grounded model review. The patch includes the 809 that matched the upstream poem ID, URL, ordered hemistichs, and exact AI-prefixed meaning.
 - Upstream reconciliation excluded 47 supported candidates with human or unmarked commentary and nine with a change in the verse text.
+- A second, blind review (Claude Opus 5.5, given each couplet with a shuffled, unlabelled set of candidate ayahs) independently picked the cited ayah for 792 of the 809 citations; the remaining 17 are listed with reasons in `enrichment/review/`. It found one wrong reference, now corrected: ghazal 1948, couplet 5 quotes «وَلَا يُلَقَّىٰهَآ إِلَّا ٱلصَّٰبِرُونَ» verbatim from 28:80, not 41:35.
+- The `quran-uthmani` edition prefixes ayah 1 of surahs 2–114 with the Basmala, which is not part of the ayah and is not in Fooladvand's translation. It is removed from the 59 quotations of an ayah 1.
 - Every changed file was parsed and compared with its base revision. Every edit is an append to one `Verses[].CoupletSummary` field. The comparison covered all other JSON fields and every Arabic and Persian quotation.
 
 ## Text credits
 
-Arabic from Al Quran Cloud’s `quran-uthmani` edition. Persian translation by Mohammad Mahdi Fooladvand (محمدمهدی فولادوند), edition `fa.fooladvand`. The appendix attributes each translation to فولادوند. [Al Quran Cloud credits](https://alquran.cloud/credits) · [Source terms](https://alquran.cloud/terms-and-conditions) · [Tanzil translation terms](https://tanzil.net/trans/)
+Arabic from Al Quran Cloud’s `quran-uthmani` edition (with its Basmala prefix on ayah 1 removed). Persian translation by Mohammad Mahdi Fooladvand (محمدمهدی فولادوند), edition `fa.fooladvand`. The appendix attributes each translation to فولادوند. [Al Quran Cloud credits](https://alquran.cloud/credits) · [Source terms](https://alquran.cloud/terms-and-conditions) · [Tanzil translation terms](https://tanzil.net/trans/)
 
 The remaining editorial questions are whether the proposed allusions fit their couplets and whether the translation terms are suitable for Ganjoor’s redistribution.
