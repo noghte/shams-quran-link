@@ -83,10 +83,38 @@ Both fixes were made at the source and regenerated through the pipeline, not han
 - **Regeneration.** `prepare_shams_pr.py` ran against a clean sparse checkout of `ganjoor/ganjoor-data` at `7d7beab`. The patch changed in exactly 60 `CoupletSummary` lines: 59 Basmala quotations and 1 reference.
 - **Verification.** `verify_shams_pr.py` re-verified 809 / 809 edits against the corrected editions. The poem's AI annotations and both reviews were re-run, and the blind review picks 28:80 at high confidence.
 
+## Second reading of the 17 non-confirmed links (2026-11-28)
+`recheck_doubtful.py` → `recheck.jsonl`. This reading is not blind. Each link went to two judges independently: Claude Opus 5.5 at max effort and Claude Sonnet 5.5 at high. Each judge saw:
+- the whole poem;
+- the cited ayah, the ayahs the blind review preferred, and their neighbours, all labelled, with Fooladvand's translation;
+- the blind reviewer's reason.
+
+Each judge chose one ruling: keep, replace, keep and add a second ayah, or drop. Every call was answered by the model it was sent to, with no fallback.
+
+| Outcome | Links |
+|---|---|
+| Both keep | 3483:8 → 28:30, 3516:9 → 5:114, 4513:11 → 28:32, 4970:11 → 7:204, 5297:6 → 89:28, 5388:4 → 12:20 |
+| Both drop | 2775:10 → 12:50, 3131:8 → 20:66, 5871:33 → 89:3 |
+| Both keep and add | 2747:11 → 20:17 + 20:18, 4572:2 → 70:4 + 70:3 |
+| Disagree | 3076:18 → 28:30, 3222:4 → 28:30, 3553:4 → 12:92, 4397:7 → 105:3, 4746:2 → 6:99, 5879:42 → 11:41 |
+
+On the six disagreements, Opus would:
+- keep 3076:18, 3222:4, 3553:4 and 4746:2;
+- add 105:4 to 4397:7;
+- drop 5879:42.
+
+Sonnet would:
+- add 28:29 to 3076:18;
+- replace 3222:4 with 28:29;
+- drop 3553:4 and 4746:2;
+- keep 4397:7 and 5879:42 as they are.
+
+The Readings, Otherwise piece applies the agreed rulings and leaves the six disputed links flagged. `shams-citations.csv` and the Ganjoor patch are **not** changed. Applying the three drops and two additions there is a decision for a human reviewer.
+
 ## Limitations
 - The reviewer is the same model family that wrote the annotations, though in a separate blind setup. Calibration shows it discriminates well, but it is not a human philologist. The 18 non-confirmed links and a sample of the confirmed ones deserve a scholar's eye.
 - Correct candidates can only come from the cited ayah, its neighbours and lexical matches, plus the reviewer's own "outside" suggestion. A purely thematic citation of a distant ayah would be judged only against that set.
 - Fooladvand's translation is taken as published. Its wording was not re-evaluated.
 
 ## Files
-`deterministic.json` · `blind.jsonl` · `calib.jsonl` · `written.jsonl` · `verses.jsonl` · `labels.json` · `verdicts.json` (per-link verdict) · `flagged.csv` (112 rows for human review) · `summary.json`
+`deterministic.json` · `blind.jsonl` · `calib.jsonl` · `written.jsonl` · `verses.jsonl` · `labels.json` · `verdicts.json` (per-link verdict) · `flagged.csv` (112 rows for human review) · `summary.json` · `recheck.jsonl` (second reading)
