@@ -1,0 +1,23 @@
+{
+  "status_counts": {
+    "none": 1971,
+    "ambiguous": 946,
+    "supported": 865,
+    "needs_review": 1
+  },
+  "expected_edits": 809,
+  "verified_edits": 809,
+  "files": 609,
+  "audit_outcomes": {
+    "needs_review/supported": 13,
+    "needs_review/ambiguous": 14,
+    "draft_appended/supported": 29,
+    "needs_review/none": 34
+  },
+  "batch_tokens": {
+    "input": 2577379,
+    "output": 2243164,
+    "cached": 0
+  },
+  "estimated_batch_usd": 20.0455
+}

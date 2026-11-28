@@ -1,0 +1,527 @@
+{
+  "config": {
+    "dataset": "armanj/ganjoor-commentary",
+    "revision": "de659ae49905e6f1beeb520d9b5ce8685b158ce0",
+    "split": "couplets/train",
+    "poet": "moulavi",
+    "kind": "verse",
+    "keys": [
+      [
+        7893,
+        25
+      ],
+      [
+        7992,
+        1
+      ],
+      [
+        8001,
+        8
+      ],
+      [
+        7893,
+        5
+      ]
+    ],
+    "screen_model": "typesafe/jev-1.14",
+    "screen_question": "Does the Persian couplet contain a distinctive quotation, image or event that could be traced to a particular Quran verse? Use the hemistichs as evidence and the meaning as a clue. Generic spiritual or religious language alone is insufficient.",
+    "cutoff": 0.2,
+    "model": "gpt-5.4",
+    "editions": [
+      "quran-uthmani",
+      "fa.fooladvand"
+    ],
+    "translation_terms": "https://tanzil.net/trans/",
+    "prompt_sha256": "4d8ec16c294beb4031409ecce707716ab93cab42a0c36793399a6ab99535a689"
+  },
+  "entries": [
+    {
+      "key": "7893:25",
+      "row": {
+        "poem_id": 7893,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱ - سرآغاز",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱ - سرآغاز",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 25,
+        "kind": "verse",
+        "hemistichs": [
+          "عشقْ جانِ طور آمد عاشقا!",
+          "طور مست و «خَرَّ مُوسیٰ‏ صٰعِقا»"
+        ],
+        "meaning": "ای عاشق، عشق جان کوه طور شد؛ کوه طور از تجلی مست شد و فرو پاشید و موسی بیهوش بر زمین افتاد، اشاره به آیهٔ قرآن.",
+        "uncertain": false,
+        "human_meaning": "آنچه که به طور جان بخشید و مست کرد، عشق بود و آنچه همچون صاعقه بر موسی آمد و او را بیهوش کرد، عشق بود. (خرَّ موسی صعقا اشاره است به آیه ۱۴۳ از سوره اعراف)"
+      },
+      "status": "supported",
+      "screen": {
+        "probability": 0.98,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 519,
+          "output_tokens": 22,
+          "cost": 2.1798e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.1798e-05,
+            "upstream_inference_prompt_cost": 2.1798e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "match": {
+        "decision": "candidate",
+        "span": "خَرَّ مُوسیٰ‏ صٰعِقا",
+        "surah": 7,
+        "ayah": 143,
+        "alternatives": [],
+        "reason": "عبارت عربیِ مصرع دوم تقریباً عینِ آیه است و با اشاره به حالِ طور، مشخصاً به تجلی بر کوه و بیهوش افتادن موسی در آیه ۱۴۳ اعراف دلالت می‌کند.",
+        "usage": {
+          "completion_tokens": 310,
+          "prompt_tokens": 561,
+          "total_tokens": 871,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 209,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      },
+      "source_url": "https://api.alquran.cloud/v1/ayah/7:143/editions/quran-uthmani,fa.fooladvand",
+      "proposed": "ای عاشق، عشق نیروی جان‌بخشِ طور است؛ همان عشقی که طور را از تجلی الهی بی‌خود کرد و موسی را بیهوش بر زمین انداخت. مصراع دوم با عبارت «خَرَّ مُوسیٰ‏ صٰعِقا» مستقیم به آیه‌ای اشاره دارد که در آن با تجلی خدا بر کوه، کوه درهم می‌شکند و موسی مدهوش می‌افتد.\n(سورهٔ الأَعۡرَافِ، آیهٔ ۱۴۳) «وَلَمَّا جَآءَ مُوسَىٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِىٓ أَنظُرْ إِلَيْكَ ۚ قَالَ لَن تَرَىٰنِى وَلَٰكِنِ ٱنظُرْ إِلَى ٱلْجَبَلِ فَإِنِ ٱسْتَقَرَّ مَكَانَهُۥ فَسَوْفَ تَرَىٰنِى ۚ فَلَمَّا تَجَلَّىٰ رَبُّهُۥ لِلْجَبَلِ جَعَلَهُۥ دَكًّۭا وَخَرَّ مُوسَىٰ صَعِقًۭا ۚ فَلَمَّآ أَفَاقَ قَالَ سُبْحَٰنَكَ تُبْتُ إِلَيْكَ وَأَنَا۠ أَوَّلُ ٱلْمُؤْمِنِينَ»\nترجمهٔ فولادوند: «و چون موسى به ميعاد ما آمد و پروردگارش با او سخن گفت، عرض كرد: «پروردگارا، خود را به من بنماى تا بر تو بنگرم.» فرمود: «هرگز مرا نخواهى ديد، ليكن به كوه بنگر؛ پس اگر بر جاى خود قرار گرفت به زودى مرا خواهى ديد. « پس چون پروردگارش به كوه جلوه نمود، آن را ريز ريز ساخت، و موسى بيهوش بر زمين افتاد، و چون به خود آمد، گفت: «تو منزهى! به درگاهت توبه كردم و من نخستين مؤمنانم.»»",
+      "reading": {
+        "decision": "supported",
+        "prose": "ای عاشق، عشق نیروی جان‌بخشِ طور است؛ همان عشقی که طور را از تجلی الهی بی‌خود کرد و موسی را بیهوش بر زمین انداخت. مصراع دوم با عبارت «خَرَّ مُوسیٰ‏ صٰعِقا» مستقیم به آیه‌ای اشاره دارد که در آن با تجلی خدا بر کوه، کوه درهم می‌شکند و موسی مدهوش می‌افتد.",
+        "reason": "",
+        "usage": {
+          "completion_tokens": 288,
+          "prompt_tokens": 960,
+          "total_tokens": 1248,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 168,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      }
+    },
+    {
+      "key": "7992:1",
+      "row": {
+        "poem_id": 7992,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱۰۰ - تفسیر بیت حکیم سنائی رضی‌ الله عنه «آسمانهاست در ولایتِ جان، کارفرمای آسمان جهان» «در ره روح پست و بالاهاست،  کوههای بلند و دریاهاست»",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱۰۰ - تفسیر بیت حکیم سنائی رضی‌ الله عنه «آسمانهاست در ولایتِ جان، کارفرمای آسمان جهان» «در ره روح پست و بالاهاست،  کوههای بلند و دریاهاست»",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh100",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 1,
+        "kind": "verse",
+        "hemistichs": [
+          "ناید آن الّا که بر خاصان پدید",
+          "باقیان فی لَبْس مِنْ خَلْقٍ جَدید"
+        ],
+        "meaning": "آن عالم جز بر برگزیدگان و خاصان آشکار نمی‌شود و دیگران، چنان‌که در قرآن آمده، دربارهٔ آفرینش تازه در شک و تردیدند.",
+        "uncertain": false,
+        "human_meaning": "باقیمانده‌ها در آفرینش جدید، در تردیدند"
+      },
+      "status": "supported",
+      "screen": {
+        "probability": 0.83,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 629,
+          "output_tokens": 22,
+          "cost": 2.6418e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.6418e-05,
+            "upstream_inference_prompt_cost": 2.6418e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "match": {
+        "decision": "candidate",
+        "span": "فی لَبْس مِنْ خَلْقٍ جَدید",
+        "surah": 50,
+        "ayah": 15,
+        "alternatives": [],
+        "reason": "عبارت عربیِ مصراع دوم به‌طور مستقیم از آیه آمده و به‌روشنی به همان تعبیر قرآنیِ شک در «آفرینش تازه» اشاره دارد.",
+        "usage": {
+          "completion_tokens": 231,
+          "prompt_tokens": 617,
+          "total_tokens": 848,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 139,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      },
+      "source_url": "https://api.alquran.cloud/v1/ayah/50:15/editions/quran-uthmani,fa.fooladvand",
+      "proposed": "این بیت می‌گوید آن حقیقت یا جهانِ نو فقط بر خاصان آشکار می‌شود و دیگران از درک آن محروم‌اند. مصراع دوم به‌طور مستقیم از تعبیر قرآنی «فی لَبْسٍ مِنْ خَلْقٍ جَدید» گرفته شده و به همان معنای شک داشتن در آفرینش تازه و نشئه‌ای دیگر اشاره دارد.\n(سورهٔ قٓ، آیهٔ ۱۵) «أَفَعَيِينَا بِٱلْخَلْقِ ٱلْأَوَّلِ ۚ بَلْ هُمْ فِى لَبْسٍۢ مِّنْ خَلْقٍۢ جَدِيدٍۢ»\nترجمهٔ فولادوند: «مگر از آفرينش نخستين [خود] به تنگ آمديم؟ [نه!] بلكه آنها از خلق جديد در شبهه‌اند.»",
+      "reading": {
+        "decision": "supported",
+        "prose": "این بیت می‌گوید آن حقیقت یا جهانِ نو فقط بر خاصان آشکار می‌شود و دیگران از درک آن محروم‌اند. مصراع دوم به‌طور مستقیم از تعبیر قرآنی «فی لَبْسٍ مِنْ خَلْقٍ جَدید» گرفته شده و به همان معنای شک داشتن در آفرینش تازه و نشئه‌ای دیگر اشاره دارد.",
+        "reason": "",
+        "usage": {
+          "completion_tokens": 317,
+          "prompt_tokens": 716,
+          "total_tokens": 1033,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 207,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      }
+    },
+    {
+      "key": "8001:8",
+      "row": {
+        "poem_id": 8001,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱۰۹ - تفسیر دعای آن دو فرشته کی هر روز بر سر هر بازاری منادی می‌کنند کی اللهم اعط کل منفق خلفا اللهم اعط کل ممسک تلفا و بیان کردن کی آن منفق مجاهد راه حقست نی مسرف راه هوا",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱۰۹ - تفسیر دعای آن دو فرشته کی هر روز بر سر هر بازاری منادی می‌کنند کی اللهم اعط کل منفق خلفا اللهم اعط کل ممسک تلفا و بیان کردن کی آن منفق مجاهد راه حقست نی مسرف راه هوا",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh109",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 8,
+        "kind": "verse",
+        "hemistichs": [
+          "در نبی انذار اهل غفلتست",
+          "کان همه انفاقهاشان حسرتست"
+        ],
+        "meaning": "در قرآن به غافلان هشدار داده شده که همهٔ بخشش‌هایشان سرانجام مایهٔ حسرت آنان خواهد شد.",
+        "uncertain": false,
+        "human_meaning": null
+      },
+      "status": "supported",
+      "screen": {
+        "probability": 0.51,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 610,
+          "output_tokens": 22,
+          "cost": 2.562e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.562e-05,
+            "upstream_inference_prompt_cost": 2.562e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "match": {
+        "decision": "candidate",
+        "span": "انفاقهاشان حسرتست",
+        "surah": 8,
+        "ayah": 36,
+        "alternatives": [],
+        "reason": "ترکیبِ «انفاق» و «حسرت» به‌طور مشخص با آیهٔ «ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةً» دربارهٔ خرج کردن کافران مطابق است.",
+        "usage": {
+          "completion_tokens": 498,
+          "prompt_tokens": 598,
+          "total_tokens": 1096,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 400,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      },
+      "source_url": "https://api.alquran.cloud/v1/ayah/8:36/editions/quran-uthmani,fa.fooladvand",
+      "proposed": "مولوی می‌گوید پیامبر به اهل غفلت هشدار داده است که خرج‌کردن‌هایشان سرانجام مایه حسرت خودشان می‌شود. این مضمون به‌طور مشخص با آیه‌ای سازگار است که درباره کافران می‌گوید مالشان را خرج می‌کنند و سپس همان خرج‌کردن بر آنان حسرت می‌گردد؛ تعبیر «انفاقهاشان حسرتست» خلاصه و فارسی‌شده همان معناست.\n(سورهٔ الأَنفَالِ، آیهٔ ۳۶) «إِنَّ ٱلَّذِينَ كَفَرُوا۟ يُنفِقُونَ أَمْوَٰلَهُمْ لِيَصُدُّوا۟ عَن سَبِيلِ ٱللَّهِ ۚ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةًۭ ثُمَّ يُغْلَبُونَ ۗ وَٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ جَهَنَّمَ يُحْشَرُونَ»\nترجمهٔ فولادوند: «بى‌گمان، كسانى كه كفر ورزيدند، اموال خود را خرج مى‌كنند تا [مردم را] از راه خدا بازدارند. پس به زودى [همه‌] آن را خرج مى‌كنند، و آنگاه حسرتى بر آنان خواهد گشت؛ سپس مغلوب مى‌شوند. و كسانى كه كفر ورزيدند، به سوى دوزخ گردآورده خواهند شد.»",
+      "reading": {
+        "decision": "supported",
+        "prose": "مولوی می‌گوید پیامبر به اهل غفلت هشدار داده است که خرج‌کردن‌هایشان سرانجام مایه حسرت خودشان می‌شود. این مضمون به‌طور مشخص با آیه‌ای سازگار است که درباره کافران می‌گوید مالشان را خرج می‌کنند و سپس همان خرج‌کردن بر آنان حسرت می‌گردد؛ تعبیر «انفاقهاشان حسرتست» خلاصه و فارسی‌شده همان معناست.",
+        "reason": "",
+        "usage": {
+          "completion_tokens": 418,
+          "prompt_tokens": 827,
+          "total_tokens": 1245,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 293,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-5.4-2026-03-05"
+      }
+    },
+    {
+      "key": "7893:5",
+      "row": {
+        "poem_id": 7893,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱ - سرآغاز",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱ - سرآغاز",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 5,
+        "kind": "verse",
+        "hemistichs": [
+          "هر کسی از ظَنّ خود شد یار من",
+          "از درون من نجُست اَسرار من"
+        ],
+        "meaning": "هر کس از روی گمان و برداشت خود با من دوست شد، اما هیچ‌کس رازهای درون مرا جست‌وجو نکرد.",
+        "uncertain": false,
+        "human_meaning": "هرکسی که با خودبینی و ظن خود با من یار گشت، نوای درونی مرا درنیافت و نغمه‌ای از من نشنید."
+      },
+      "status": "screened_out",
+      "screen": {
+        "probability": 0.18,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 493,
+          "output_tokens": 22,
+          "cost": 2.0706e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.0706e-05,
+            "upstream_inference_prompt_cost": 2.0706e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      }
+    }
+  ],
+  "sources": {
+    "https://api.alquran.cloud/v1/ayah/7:143/editions/quran-uthmani,fa.fooladvand": [
+      {
+        "number": 1097,
+        "text": "وَلَمَّا جَآءَ مُوسَىٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِىٓ أَنظُرْ إِلَيْكَ ۚ قَالَ لَن تَرَىٰنِى وَلَٰكِنِ ٱنظُرْ إِلَى ٱلْجَبَلِ فَإِنِ ٱسْتَقَرَّ مَكَانَهُۥ فَسَوْفَ تَرَىٰنِى ۚ فَلَمَّا تَجَلَّىٰ رَبُّهُۥ لِلْجَبَلِ جَعَلَهُۥ دَكًّۭا وَخَرَّ مُوسَىٰ صَعِقًۭا ۚ فَلَمَّآ أَفَاقَ قَالَ سُبْحَٰنَكَ تُبْتُ إِلَيْكَ وَأَنَا۠ أَوَّلُ ٱلْمُؤْمِنِينَ",
+        "edition": {
+          "identifier": "quran-uthmani",
+          "language": "ar",
+          "name": "القرآن الكريم برسم العثماني (uthmani)",
+          "englishName": "Uthmani",
+          "format": "text",
+          "type": "quran",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 7,
+          "name": "سُورَةُ الأَعۡرَافِ",
+          "englishName": "Al-A'raaf",
+          "englishNameTranslation": "The Heights",
+          "numberOfAyahs": 206,
+          "revelationType": "Meccan"
+        },
+        "numberInSurah": 143,
+        "juz": 9,
+        "manzil": 2,
+        "page": 167,
+        "ruku": 138,
+        "hizbQuarter": 67,
+        "sajda": false
+      },
+      {
+        "number": 1097,
+        "text": "و چون موسى به ميعاد ما آمد و پروردگارش با او سخن گفت، عرض كرد: «پروردگارا، خود را به من بنماى تا بر تو بنگرم.» فرمود: «هرگز مرا نخواهى ديد، ليكن به كوه بنگر؛ پس اگر بر جاى خود قرار گرفت به زودى مرا خواهى ديد. « پس چون پروردگارش به كوه جلوه نمود، آن را ريز ريز ساخت، و موسى بيهوش بر زمين افتاد، و چون به خود آمد، گفت: «تو منزهى! به درگاهت توبه كردم و من نخستين مؤمنانم.»",
+        "edition": {
+          "identifier": "fa.fooladvand",
+          "language": "fa",
+          "name": "فولادوند",
+          "englishName": "Mohammad Mahdi Fooladvand",
+          "format": "text",
+          "type": "translation",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 7,
+          "name": "سُورَةُ الأَعۡرَافِ",
+          "englishName": "Al-A'raaf",
+          "englishNameTranslation": "The Heights",
+          "numberOfAyahs": 206,
+          "revelationType": "Meccan"
+        },
+        "numberInSurah": 143,
+        "juz": 9,
+        "manzil": 2,
+        "page": 167,
+        "ruku": 138,
+        "hizbQuarter": 67,
+        "sajda": false
+      }
+    ],
+    "https://api.alquran.cloud/v1/ayah/50:15/editions/quran-uthmani,fa.fooladvand": [
+      {
+        "number": 4645,
+        "text": "أَفَعَيِينَا بِٱلْخَلْقِ ٱلْأَوَّلِ ۚ بَلْ هُمْ فِى لَبْسٍۢ مِّنْ خَلْقٍۢ جَدِيدٍۢ",
+        "edition": {
+          "identifier": "quran-uthmani",
+          "language": "ar",
+          "name": "القرآن الكريم برسم العثماني (uthmani)",
+          "englishName": "Uthmani",
+          "format": "text",
+          "type": "quran",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 50,
+          "name": "سُورَةُ قٓ",
+          "englishName": "Qaaf",
+          "englishNameTranslation": "The letter Qaaf",
+          "numberOfAyahs": 45,
+          "revelationType": "Meccan"
+        },
+        "numberInSurah": 15,
+        "juz": 26,
+        "manzil": 7,
+        "page": 518,
+        "ruku": 452,
+        "hizbQuarter": 207,
+        "sajda": false
+      },
+      {
+        "number": 4645,
+        "text": "مگر از آفرينش نخستين [خود] به تنگ آمديم؟ [نه!] بلكه آنها از خلق جديد در شبهه‌اند.",
+        "edition": {
+          "identifier": "fa.fooladvand",
+          "language": "fa",
+          "name": "فولادوند",
+          "englishName": "Mohammad Mahdi Fooladvand",
+          "format": "text",
+          "type": "translation",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 50,
+          "name": "سُورَةُ قٓ",
+          "englishName": "Qaaf",
+          "englishNameTranslation": "The letter Qaaf",
+          "numberOfAyahs": 45,
+          "revelationType": "Meccan"
+        },
+        "numberInSurah": 15,
+        "juz": 26,
+        "manzil": 7,
+        "page": 518,
+        "ruku": 452,
+        "hizbQuarter": 207,
+        "sajda": false
+      }
+    ],
+    "https://api.alquran.cloud/v1/ayah/8:36/editions/quran-uthmani,fa.fooladvand": [
+      {
+        "number": 1196,
+        "text": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ يُنفِقُونَ أَمْوَٰلَهُمْ لِيَصُدُّوا۟ عَن سَبِيلِ ٱللَّهِ ۚ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةًۭ ثُمَّ يُغْلَبُونَ ۗ وَٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ جَهَنَّمَ يُحْشَرُونَ",
+        "edition": {
+          "identifier": "quran-uthmani",
+          "language": "ar",
+          "name": "القرآن الكريم برسم العثماني (uthmani)",
+          "englishName": "Uthmani",
+          "format": "text",
+          "type": "quran",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 8,
+          "name": "سُورَةُ الأَنفَالِ",
+          "englishName": "Al-Anfaal",
+          "englishNameTranslation": "The Spoils of War",
+          "numberOfAyahs": 75,
+          "revelationType": "Medinan"
+        },
+        "numberInSurah": 36,
+        "juz": 9,
+        "manzil": 2,
+        "page": 181,
+        "ruku": 149,
+        "hizbQuarter": 72,
+        "sajda": false
+      },
+      {
+        "number": 1196,
+        "text": "بى‌گمان، كسانى كه كفر ورزيدند، اموال خود را خرج مى‌كنند تا [مردم را] از راه خدا بازدارند. پس به زودى [همه‌] آن را خرج مى‌كنند، و آنگاه حسرتى بر آنان خواهد گشت؛ سپس مغلوب مى‌شوند. و كسانى كه كفر ورزيدند، به سوى دوزخ گردآورده خواهند شد.",
+        "edition": {
+          "identifier": "fa.fooladvand",
+          "language": "fa",
+          "name": "فولادوند",
+          "englishName": "Mohammad Mahdi Fooladvand",
+          "format": "text",
+          "type": "translation",
+          "direction": "rtl"
+        },
+        "surah": {
+          "number": 8,
+          "name": "سُورَةُ الأَنفَالِ",
+          "englishName": "Al-Anfaal",
+          "englishNameTranslation": "The Spoils of War",
+          "numberOfAyahs": 75,
+          "revelationType": "Medinan"
+        },
+        "numberInSurah": 36,
+        "juz": 9,
+        "manzil": 2,
+        "page": 181,
+        "ruku": 149,
+        "hizbQuarter": 72,
+        "sajda": false
+      }
+    ]
+  },
+  "edition": {
+    "identifier": "fa.fooladvand",
+    "language": "fa",
+    "name": "فولادوند",
+    "englishName": "Mohammad Mahdi Fooladvand",
+    "format": "text",
+    "type": "translation",
+    "direction": "rtl"
+  }
+}

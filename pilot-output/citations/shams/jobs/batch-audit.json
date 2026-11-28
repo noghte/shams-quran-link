@@ -1,0 +1,12 @@
+{
+  "id": "batch_6b039f7d842081909ff4582a18bf830e",
+  "sha256": "229b39bda3fdcbf232b75701315f21a8ada66c9bf4d0f550c45476e9cf9141a8",
+  "input_file_id": "file-MQtzAXGQiuZMynyVxVwSXz",
+  "status": "completed",
+  "counts": {
+    "completed": 90,
+    "failed": 0,
+    "total": 90
+  },
+  "errors": null
+}

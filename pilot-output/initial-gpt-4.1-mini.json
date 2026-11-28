@@ -1,0 +1,262 @@
+{
+  "config": {
+    "dataset": "armanj/ganjoor-commentary",
+    "revision": "de659ae49905e6f1beeb520d9b5ce8685b158ce0",
+    "split": "couplets/train",
+    "poet": "moulavi",
+    "kind": "verse",
+    "keys": [
+      [
+        7893,
+        25
+      ],
+      [
+        7992,
+        1
+      ],
+      [
+        8001,
+        8
+      ],
+      [
+        7893,
+        5
+      ]
+    ],
+    "screen_model": "typesafe/jev-1.14",
+    "screen_question": "Does the Persian couplet contain a distinctive quotation, image or event that could be traced to a particular Quran verse? Use the hemistichs as evidence and the meaning as a clue. Generic spiritual or religious language alone is insufficient.",
+    "cutoff": 0.2,
+    "model": "gpt-4.1-mini-2025-04-14",
+    "editions": [
+      "quran-uthmani",
+      "fa.fooladvand"
+    ],
+    "translation_terms": "https://tanzil.net/trans/",
+    "prompt_sha256": "fdeef5ec7af542d1f0429c1947a5a870de33bd8da04c59c01b03cdeffd8e34b8"
+  },
+  "entries": [
+    {
+      "key": "7893:25",
+      "row": {
+        "poem_id": 7893,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱ - سرآغاز",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱ - سرآغاز",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 25,
+        "kind": "verse",
+        "hemistichs": [
+          "عشقْ جانِ طور آمد عاشقا!",
+          "طور مست و «خَرَّ مُوسیٰ‏ صٰعِقا»"
+        ],
+        "meaning": "ای عاشق، عشق جان کوه طور شد؛ کوه طور از تجلی مست شد و فرو پاشید و موسی بیهوش بر زمین افتاد، اشاره به آیهٔ قرآن.",
+        "uncertain": false,
+        "human_meaning": "آنچه که به طور جان بخشید و مست کرد، عشق بود و آنچه همچون صاعقه بر موسی آمد و او را بیهوش کرد، عشق بود. (خرَّ موسی صعقا اشاره است به آیه ۱۴۳ از سوره اعراف)"
+      },
+      "status": "failed",
+      "screen": {
+        "probability": 0.98,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 519,
+          "output_tokens": 22,
+          "cost": 2.1798e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.1798e-05,
+            "upstream_inference_prompt_cost": 2.1798e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "error": "ValueError  Candidate must identify one verse"
+    },
+    {
+      "key": "7992:1",
+      "row": {
+        "poem_id": 7992,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱۰۰ - تفسیر بیت حکیم سنائی رضی‌ الله عنه «آسمانهاست در ولایتِ جان، کارفرمای آسمان جهان» «در ره روح پست و بالاهاست،  کوههای بلند و دریاهاست»",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱۰۰ - تفسیر بیت حکیم سنائی رضی‌ الله عنه «آسمانهاست در ولایتِ جان، کارفرمای آسمان جهان» «در ره روح پست و بالاهاست،  کوههای بلند و دریاهاست»",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh100",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 1,
+        "kind": "verse",
+        "hemistichs": [
+          "ناید آن الّا که بر خاصان پدید",
+          "باقیان فی لَبْس مِنْ خَلْقٍ جَدید"
+        ],
+        "meaning": "آن عالم جز بر برگزیدگان و خاصان آشکار نمی‌شود و دیگران، چنان‌که در قرآن آمده، دربارهٔ آفرینش تازه در شک و تردیدند.",
+        "uncertain": false,
+        "human_meaning": "باقیمانده‌ها در آفرینش جدید، در تردیدند"
+      },
+      "status": "none",
+      "screen": {
+        "probability": 0.81,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 629,
+          "output_tokens": 22,
+          "cost": 2.6418e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.6418e-05,
+            "upstream_inference_prompt_cost": 2.6418e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "match": {
+        "decision": "none",
+        "span": "",
+        "surah": null,
+        "ayah": null,
+        "alternatives": [
+          "سوره بقره آیه ٢٩",
+          "سوره نحل آیه ٣٣"
+        ],
+        "reason": "مصراع «باقیان فی لَبْس مِنْ خَلْقٍ جَدید» به آیه ٢٩ سوره بقره و آیه ٣٣ سوره نحل شباهت دارد که درباره خلقت آسمان‌ها و زمین است، اما بیت به طور مشخص به هیچ یک از این آیات اشاره نمی‌کند و مفهوم آن کلی‌تر است. همچنین بیت به طور مشخص سخن خاصان و آشکار شدن عالم برای آنان را بیان می‌کند که در آیات مذکور به این موضوع اشاره نشده است.",
+        "usage": {
+          "completion_tokens": 158,
+          "prompt_tokens": 575,
+          "total_tokens": 733,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-4.1-mini-2025-04-14"
+      }
+    },
+    {
+      "key": "8001:8",
+      "row": {
+        "poem_id": 8001,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱۰۹ - تفسیر دعای آن دو فرشته کی هر روز بر سر هر بازاری منادی می‌کنند کی اللهم اعط کل منفق خلفا اللهم اعط کل ممسک تلفا و بیان کردن کی آن منفق مجاهد راه حقست نی مسرف راه هوا",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱۰۹ - تفسیر دعای آن دو فرشته کی هر روز بر سر هر بازاری منادی می‌کنند کی اللهم اعط کل منفق خلفا اللهم اعط کل ممسک تلفا و بیان کردن کی آن منفق مجاهد راه حقست نی مسرف راه هوا",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh109",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 8,
+        "kind": "verse",
+        "hemistichs": [
+          "در نبی انذار اهل غفلتست",
+          "کان همه انفاقهاشان حسرتست"
+        ],
+        "meaning": "در قرآن به غافلان هشدار داده شده که همهٔ بخشش‌هایشان سرانجام مایهٔ حسرت آنان خواهد شد.",
+        "uncertain": false,
+        "human_meaning": null
+      },
+      "status": "none",
+      "screen": {
+        "probability": 0.48,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 610,
+          "output_tokens": 22,
+          "cost": 2.562e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.562e-05,
+            "upstream_inference_prompt_cost": 2.562e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      },
+      "match": {
+        "decision": "none",
+        "span": "",
+        "surah": null,
+        "ayah": null,
+        "alternatives": [
+          "سوره بقره آیه 2",
+          "سوره نسا آیه 142"
+        ],
+        "reason": "مصراع‌ها به هشدار دادن به غافلان اشاره دارند و به حسرت بخشش‌های آنان می‌پردازند، اما هیچ آیه‌ای از قرآن به طور مشخص این مضمون را با همین عبارت‌ها بیان نمی‌کند. آیات مختلفی درباره انذار و غفلت وجود دارد، اما هیچ کدام به طور مشخص به «در نبی انذار اهل غفلتست» و «کان همه انفاقهاشان حسرتست» اشاره نمی‌کنند. بنابراین نمی‌توان آیه مشخصی را به این بیت نسبت داد.",
+        "usage": {
+          "completion_tokens": 154,
+          "prompt_tokens": 556,
+          "total_tokens": 710,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0
+          }
+        },
+        "model": "gpt-4.1-mini-2025-04-14"
+      }
+    },
+    {
+      "key": "7893:5",
+      "row": {
+        "poem_id": 7893,
+        "poet": "moulavi",
+        "poet_name": "جلال الدین محمد مولوی",
+        "title": "بخش ۱ - سرآغاز",
+        "full_title": "مولانا » مثنوی معنوی » دفتر اول » بخش ۱ - سرآغاز",
+        "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+        "form": "Masnavi",
+        "metre": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+        "language": "fa",
+        "couplet_index": 5,
+        "kind": "verse",
+        "hemistichs": [
+          "هر کسی از ظَنّ خود شد یار من",
+          "از درون من نجُست اَسرار من"
+        ],
+        "meaning": "هر کس از روی گمان و برداشت خود با من دوست شد، اما هیچ‌کس رازهای درون مرا جست‌وجو نکرد.",
+        "uncertain": false,
+        "human_meaning": "هرکسی که با خودبینی و ظن خود با من یار گشت، نوای درونی مرا درنیافت و نغمه‌ای از من نشنید."
+      },
+      "status": "screened_out",
+      "screen": {
+        "probability": 0.18,
+        "model": "typesafe/jev-1.14-20261014",
+        "usage": {
+          "input_tokens": 493,
+          "output_tokens": 22,
+          "cost": 2.0706e-05,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.0706e-05,
+            "upstream_inference_prompt_cost": 2.0706e-05,
+            "upstream_inference_completions_cost": 0
+          }
+        }
+      }
+    }
+  ],
+  "sources": {},
+  "edition": {
+    "identifier": "fa.fooladvand",
+    "language": "fa",
+    "name": "فولادوند",
+    "englishName": "Mohammad Mahdi Fooladvand",
+    "format": "text",
+    "type": "translation",
+    "direction": "rtl"
+  }
+}

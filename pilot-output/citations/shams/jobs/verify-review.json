@@ -1,0 +1,12 @@
+{
+  "id": "batch_6b03a3b4cf308190affb7c96852b4fb0",
+  "sha256": "4bde826431d8bc60845bd07b6ed4cfb1bad1643824487b17774c952a32aabdb3",
+  "input_file_id": "file-AXpBLd1y3EPxNhz56WrMP6",
+  "status": "completed",
+  "counts": {
+    "completed": 898,
+    "failed": 0,
+    "total": 898
+  },
+  "errors": null
+}
